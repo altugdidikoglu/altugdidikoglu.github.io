@@ -11,7 +11,7 @@ navbar:
       href: data.html
     - text: "Projects"
       href: projects.html
-    - text: "Lab"
+    - text: "Team"
       href: lab.html
     - text: "Public outreach"
       href: public_outreach.html
@@ -20,5 +20,10 @@ navbar:
 
 output:
   html_document:
+    theme: flatly
+    highlight: textmate
+    css: assets/site.css
+    includes:
+      after_body: includes/footer.html
     toc: true
     toc_depth: 2

@@ -1,0 +1,29 @@
+/* Research domains, data networks and funding share the resource-page visual system. */
+.domain-grid,.network-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.domain-card { padding:28px; background:var(--white); border:1px solid var(--line); border-radius:10px; min-width:0; }
+.domain-number { display:block; margin-bottom:22px; color:#8c7350; font:16px/1 Georgia,serif; }
+.domain-card p { color:var(--muted); margin-bottom:0; }
+.domain-wide { grid-column:1/-1; }
+.domain-wide h3 { max-width:650px; }
+.domain-wide p { max-width:840px; }
+.network-card { display:flex; flex-direction:column; padding:26px 28px; border:1px solid var(--line); border-radius:10px; background:var(--white); min-width:0; }
+.network-card p:not(.resource-label) { color:var(--muted); }
+.network-card .resource-link { margin-top:auto; align-self:flex-start; }
+.network-grid { grid-auto-rows:1fr; }
+.grant-list { border:1px solid var(--line); border-radius:10px; background:var(--white); padding:0 28px; }
+.grant-row { display:grid; grid-template-columns:110px minmax(0,1fr); gap:26px; padding:24px 0; border-bottom:1px solid var(--line); }
+.grant-row:last-child { border-bottom:0; }
+.research-library .grant-row .grant-date { font-size:13px; color:#6d765f; margin:3px 0 0; }
+.research-library .grant-row h3 { font-family:Arial,Helvetica,sans-serif; font-size:15px; font-weight:600; letter-spacing:0; margin:0 0 8px !important; }
+.grant-row div>p { color:var(--muted); margin:0; }
+.research-contact { padding:28px 30px; border-left:3px solid var(--accent); background:#eeefe8; border-radius:0 8px 8px 0; }
+.research-contact h2 { margin:0 0 12px !important; font-size:27px; }
+.research-contact p { color:var(--muted); font-size:14px; margin:0; }
+@media(max-width:767px) {
+ .domain-grid,.network-grid { grid-template-columns:minmax(0,1fr); }
+ .domain-card,.network-card { padding:22px; }
+ .grant-list { padding:0 22px; }
+ .grant-row { grid-template-columns:minmax(0,1fr); gap:10px; }
+ .research-contact { padding:22px; }
+}
+@media print { .domain-card,.network-card,.grant-row { break-inside:avoid; } }

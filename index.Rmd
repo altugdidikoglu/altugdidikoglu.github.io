@@ -5,67 +5,74 @@ editor_options:
     wrap: 72
 output:
   html_document:
+    toc: false
     theme: flatly
     highlight: textmate
 ---
 
-<head><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"></head>
+::: {.profile-hero}
+::: {.profile-photo}
 
-![](img/photo.png){width="350"}
-
-<hr>
-
-I am an Assistant Professor in the Department of Neuroscience at the
-Izmir Institute of Technology, Turkey. As a neuroscientist with a focus
-on sleep and circadian biology, my research explores how biological,
-environmental, and social factors influence biological rhythms across
-the lifespan—from development to aging. I am particularly interested in
-understanding the impact of light exposure in real-world environments,
-aiming to uncover its role in shaping our circadian health and
-well-being.
-
-<hr>
-
-**Education and Experience**
-
--   Izmir Institute of Technology \| Turkey \| Assistant Professor \| (2023-present)
-
--   The University of Manchester \| UK \| Postdoctoral researcher (2021-2023)
-
--   The University of Manchester \| UK \| PhD in Neuroscience (2021)
-
--   King's College London \| UK \| MSc in Neuroscience in Developmental Neurobiology (2017)
-
--   Istanbul Technical University \| Turkey \| BSc in Molecular Biology and Genetics (2011)
-
-<hr>
-
-<br>
-
-**Connect with me:**
-
-::: {style="display: flex; gap: 15px;"}
-<a href="https://www.linkedin.com/in/altugdidikoglu" target="_blank" style="color: black;">
-<i class="fab fa-linkedin fa-3x"></i> </a>
-
-<a href="https://www.researchgate.net/profile/Altug-Didikoglu" target="_blank" style="color: black;">
-<i class="fab fa-researchgate fa-3x"></i> </a>
-
-<a href="https://github.com/altugdidikoglu" target="_blank" style="color: black;">
-<i class="fab fa-github fa-3x"></i> </a>
-
-<a href="https://orcid.org/0000-0002-5582-6956" target="_blank" style="color: black;">
-<i class="fab fa-orcid fa-3x"></i> </a>
+![Altug Didikoglu](img/photo.png){width="350"}
 :::
 
-Dr. Altug Didikoglu
+::: {.profile-intro}
+<p class="eyebrow">Neuroscience · Sleep · Circadian rhythms · Light</p>
 
-Translational Chronobiology Laboratory
+# Altug Didikoglu, PhD {.toc-ignore}
 
-Department of Neuroscience
+I am a neuroscientist exploring how light, sleep, and circadian rhythms
+shape health and well-being across the lifespan. My research brings
+together biological, environmental, and social perspectives to understand
+how our daily environments influence the rhythms of life—from development
+to aging.
 
-Izmir Institute of Technology
+I am particularly interested in light exposure in everyday life: how to
+measure it accurately, understand its biological effects, and translate
+these insights into healthier environments. My work also extends beyond
+human health, developing approaches to quantify biologically relevant
+light exposure across species and ecological systems.
 
-Izmir, Turkey
+:::
+:::
 
-altugdidikoglu (at) iyte.edu.tr
+<hr>
+
+## Education and Experience
+
+-   **Assistant Professor** <span class="career-date">2026–present</span><br>
+    The University of Manchester<br>
+    Division of Integrative Physiology · UK
+
+-   **Assistant Professor** <span class="career-date">2023–present</span><br>
+    Izmir Institute of Technology<br>
+    Division of Neuroscience · Türkiye
+
+-   **Honorary Researcher** <span class="career-date">2023–2026</span><br>
+    The University of Manchester<br>
+    Division of Neuroscience · UK
+
+-   **Postdoctoral Researcher** <span class="career-date">2021–2023</span><br>
+    The University of Manchester<br>
+    Centre for Biological Timing · UK
+
+-   **PhD in Neuroscience** <span class="career-date">2017–2021</span><br>
+    The University of Manchester · UK
+
+-   **MSc in Neuroscience in Developmental Neurobiology** <span class="career-date">2016–2017</span><br>
+    King’s College London · UK
+
+-   **BSc in Molecular Biology and Genetics** <span class="career-date">2011–2015</span><br>
+    Istanbul Technical University · Türkiye
+
+<hr>
+
+
+## Connect with me
+
+::: {.social-links}
+[LinkedIn](https://www.linkedin.com/in/altugdidikoglu)
+[ResearchGate](https://www.researchgate.net/profile/Altug-Didikoglu)
+[GitHub](https://github.com/altugdidikoglu)
+[ORCID](https://orcid.org/0000-0002-5582-6956)
+:::

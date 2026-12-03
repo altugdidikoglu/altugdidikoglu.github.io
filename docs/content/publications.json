@@ -1,0 +1,452 @@
+{
+  "topics": [
+    "Quantification of light",
+    "Real-world light monitoring",
+    "Eating rhythms & health",
+    "Light sensitivity",
+    "Sleep health",
+    "Psychometrics",
+    "Lighting & education",
+    "Interventions",
+    "Early life programming",
+    "Light & cognition",
+    "Sleep & ageing",
+    "Bioimaging"
+  ],
+  "publications": [
+    {
+      "title": "Recommended biological spectral sensitivity functions for measuring and managing light at night",
+      "authors": "Lucas R.J., Brown T.M., Brainard G., **Didikoglu A.**, et al.",
+      "journal": "PLOS Biology",
+      "doi": "10.1371/journal.pbio.3004116",
+      "tags": [
+        "Quantification of light"
+      ],
+      "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004116",
+      "year": 2026,
+      "kind": "article",
+      "url": "https://doi.org/10.1371/journal.pbio.3004116",
+      "verified_on": "2026-12-03"
+    },
+    {
+      "title": "Physiologically relevant real-world light exposure and its behavioural and environmental determinants in Izmir, Türkiye",
+      "authors": "Akgun S.G., Aydin S.N., Kayar Z., Zauner J., Spitschan M., **Didikoglu A.**",
+      "journal": "Open Research Europe",
+      "doi": "10.12688/openreseurope.24060.1",
+      "tags": [
+        "Real-world light monitoring"
+      ],
+      "source": "https://ore.eu/article/view/1528",
+      "year": 2026,
+      "kind": "article",
+      "url": "https://doi.org/10.12688/openreseurope.24060.1",
+      "verified_on": "2026-12-03"
+    },
+    {
+      "title": "Adaptation of the Light Exposure Behavior Assessment into Turkish: a validity and reliability study",
+      "authors": "**Didikoglu A.**, Kayar Z., Arabacıoğlu İ., Gemici B., et al.",
+      "journal": "Journal of Turkish Sleep Medicine",
+      "doi": "10.4274/jtsm.galenos.2026.13741",
+      "tags": [
+        "Psychometrics",
+        "Real-world light monitoring"
+      ],
+      "source": "https://jtsm.org/articles/adaptation-of-the-light-exposure-behavior-assessment-into-turkish-a-validity-and-reliability-study/doi/jtsm.galenos.2026.13741",
+      "year": 2026,
+      "kind": "article",
+      "url": "https://doi.org/10.4274/jtsm.galenos.2026.13741",
+      "verified_on": "2026-12-03"
+    },
+    {
+      "title": "Light exposure and sleep architecture in real-world settings",
+      "authors": "Akgun S.G., Gemici B., Roddis C., et al., **Didikoglu A.**",
+      "journal": "npj Biological Timing and Sleep",
+      "doi": "10.1038/s44323-026-00087-z",
+      "tags": [
+        "Real-world light monitoring",
+        "Sleep health"
+      ],
+      "source": "https://www.nature.com/articles/s44323-026-00087-z",
+      "year": 2026,
+      "kind": "article",
+      "url": "https://doi.org/10.1038/s44323-026-00087-z",
+      "verified_on": "2026-12-03"
+    },
+    {
+      "title": "Clinical utility of quantitative MRI parameters for differentiation of renal tumor subtypes and WHO grades: a multiparametric approach with internal cortical reference",
+      "authors": "Sari E.A., Sari S., Altay C., **Didikoglu A.**, Kervan F.M., Secil M.",
+      "journal": "Journal of Clinical Medicine",
+      "doi": "10.3390/jcm15103653",
+      "tags": [
+        "Bioimaging"
+      ],
+      "source": "https://www.mdpi.com/2077-0383/15/10/3653",
+      "year": 2026,
+      "kind": "article",
+      "url": "https://doi.org/10.3390/jcm15103653",
+      "verified_on": "2026-12-03"
+    },
+    {
+      "year": 2025,
+      "title": "Relationships between light exposure and aspects of cognitive function in everyday life",
+      "authors": "**Didikoglu A.**, et al.",
+      "journal": "Communications Psychology",
+      "url": "https://doi.org/10.1038/s44271-025-00373-9",
+      "doi": "10.1038/s44271-025-00373-9",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Real-world light monitoring",
+        "Light & cognition"
+      ]
+    },
+    {
+      "year": 2025,
+      "title": "Meal timing trajectories in older adults and their associations with morbidity, genetic profiles, and mortality",
+      "authors": "Dashti H.S., ..., **Didikoglu A.**.",
+      "journal": "Communications Medicine",
+      "url": "https://doi.org/10.1038/s43856-025-01035-x",
+      "doi": "10.1038/s43856-025-01035-x",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Eating rhythms & health"
+      ]
+    },
+    {
+      "year": 2025,
+      "title": "Pupillometric and perceptual approaches provide independent estimates of melanopsin activity in humans",
+      "authors": "Woelders T., **Didikoglu A.**, et al.",
+      "journal": "Sleep",
+      "url": "https://doi.org/10.1093/sleep/zsae289",
+      "doi": "10.1093/sleep/zsae289",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Light sensitivity"
+      ]
+    },
+    {
+      "year": 2025,
+      "title": "Measuring light exposure in daily life: a review of wearable light loggers",
+      "authors": "Duijnhoven J.V., ..., **Didikoglu A.**, et al.",
+      "journal": "Building and Environment",
+      "url": "https://doi.org/10.1016/j.buildenv.2025.112771",
+      "doi": "10.1016/j.buildenv.2025.112771",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Quantification of light",
+        "Real-world light monitoring"
+      ]
+    },
+    {
+      "year": 2025,
+      "title": "Narcolepsy genetic variants associated with sleep efficiency in a community dwelling older cohort",
+      "authors": "Jervis S., ..., **Didikoglu A.**, et al.",
+      "journal": "Sleep Science and Practice",
+      "url": "https://doi.org/10.1186/s41606-025-00135-w",
+      "doi": "10.1186/s41606-025-00135-w",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Sleep health"
+      ]
+    },
+    {
+      "year": 2024,
+      "title": "Beyond lux: methods for species and photoreceptor-specific quantification of ambient light for mammals",
+      "authors": "McDowell R.J., **Didikoglu A.**, et al.",
+      "journal": "BMC Biology",
+      "url": "https://doi.org/10.1186/s12915-024-02038-1",
+      "doi": "10.1186/s12915-024-02038-1",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Quantification of light"
+      ]
+    },
+    {
+      "year": 2024,
+      "title": "Protocol for a prospective, multicentre, cross-sectional cohort study to assess personal light exposure",
+      "authors": "Guidolin C., ..., **Didikoglu A.**, et al.",
+      "journal": "BMC Public Health",
+      "url": "https://doi.org/10.1186/s12889-024-20206-4",
+      "doi": "10.1186/s12889-024-20206-4",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Real-world light monitoring"
+      ]
+    },
+    {
+      "year": 2024,
+      "title": "Assessment of the validity and reliability of Edinburgh Postpartum Depression Scale in Turkish men",
+      "authors": "Alkan C., **Didikoglu A.**, et al.",
+      "journal": "Journal of Perinatal Medicine",
+      "url": "https://doi.org/10.1515/jpm-2024-0026",
+      "doi": "10.1515/jpm-2024-0026",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Psychometrics"
+      ]
+    },
+    {
+      "year": 2024,
+      "title": "Optimizing lighting design in educational settings for enhanced cognitive performance: a literature review",
+      "authors": "Celik M., **Didikoglu A.**, et al.",
+      "journal": "Energy and Buildings",
+      "url": "https://doi.org/10.1016/j.enbuild.2024.115180",
+      "doi": "10.1016/j.enbuild.2024.115180",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Lighting & education"
+      ]
+    },
+    {
+      "year": 2024,
+      "title": "Depression in older adults and its associations with sleep and synaptic density",
+      "authors": "**Didikoglu A.**, et al.",
+      "journal": "Journal of Affective Disorders",
+      "url": "https://doi.org/10.1016/j.jad.2024.08.186",
+      "doi": "10.1016/j.jad.2024.08.186",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Sleep health",
+        "Sleep & ageing",
+        "Bioimaging"
+      ]
+    },
+    {
+      "year": 2024,
+      "title": "Recommendations for measuring and standardizing light for laboratory mammals to improve welfare and reproducibility in animal research",
+      "authors": "Lucas R.J., ..., **Didikoglu A.**, et al.",
+      "journal": "PLOS Biology",
+      "url": "https://doi.org/10.1371/journal.pbio.3002535",
+      "doi": "10.1371/journal.pbio.3002535",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Quantification of light"
+      ]
+    },
+    {
+      "year": 2024,
+      "title": "A wrist worn internet-of-things sensor node for wearable equivalent daylight illuminance monitoring",
+      "authors": "Mohammmadian N., **Didikoglu A.**, et al.",
+      "journal": "IEEE Internet of Things Journal",
+      "url": "https://doi.org/10.1109/JIOT.2024.3355330",
+      "doi": "10.1109/JIOT.2024.3355330",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Quantification of light",
+        "Real-world light monitoring"
+      ]
+    },
+    {
+      "year": 2023,
+      "title": "Light-Dark and Activity Rhythm Therapy (L-DART) to improve sleep in people with schizophrenia spectrum disorders: a single group mixed methods study of feasibility, acceptability and adherence",
+      "authors": "Faulkner S., **Didikoglu A.**, et al.",
+      "journal": "Clocks & Sleep",
+      "url": "https://doi.org/10.3390/clockssleep5040048",
+      "doi": "10.3390/clockssleep5040048",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Interventions",
+        "Sleep health"
+      ]
+    },
+    {
+      "year": 2023,
+      "title": "Associations between light exposure and sleep timing and sleepiness while awake in a sample of UK adults in everyday life",
+      "authors": "**Didikoglu A.**, et al.",
+      "journal": "PNAS",
+      "url": "https://doi.org/10.1073/pnas.2301608120",
+      "doi": "10.1073/pnas.2301608120",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Real-world light monitoring",
+        "Sleep health"
+      ]
+    },
+    {
+      "year": 2023,
+      "title": "Education mediating the associations between early life factors and frailty: a cross-sectional study of the UK Biobank",
+      "authors": "Maharani A., **Didikoglu A.**, et al.",
+      "journal": "BMJ Open",
+      "url": "http://doi.org/10.1136/bmjopen-2021-057511",
+      "doi": "10.1136/bmjopen-2021-057511",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Early life programming"
+      ]
+    },
+    {
+      "year": 2023,
+      "title": "Narcolepsy associated genetic variants associated with impaired cognition in a community dwelling older cohort",
+      "authors": "Jervis S., et al.",
+      "journal": "Journal of Sleep Disorders & Therapy",
+      "url": "https://www.longdom.org/open-access/narcolepsy-associated-genetic-variants-associated-with-impaired-cognition-in-a-community-dwelling-older-cohort-102647.html",
+      "doi": "",
+      "kind": "article",
+      "altmetric_handle": "Narcolepsy Associated Genetic Variants Associated with Impaired Cognition in A Community Dwelling Older Cohort",
+      "tags": [
+        "Sleep health"
+      ]
+    },
+    {
+      "year": 2022,
+      "title": "Brighter Time: a smartphone app recording cognitive task performance and illuminance in everyday life",
+      "authors": "Gardesevic M., **Didikoglu A.**, et al.",
+      "journal": "Clocks & Sleep",
+      "url": "https://doi.org/10.3390/clockssleep4040045",
+      "doi": "10.3390/clockssleep4040045",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Real-world light monitoring",
+        "Light & cognition"
+      ]
+    },
+    {
+      "year": 2022,
+      "title": "Associations between chronotype and employment status in a longitudinal study of an elderly population",
+      "authors": "**Didikoglu A.**, et al.",
+      "journal": "Chronobiology International",
+      "url": "https://doi.org/10.1080/07420528.2022.2071158",
+      "doi": "10.1080/07420528.2022.2071158",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Sleep & ageing"
+      ]
+    },
+    {
+      "year": 2021,
+      "title": "The effect of season of birth on brain epigenome-wide DNA methylation of older adults",
+      "authors": "**Didikoglu A.**, et al.",
+      "journal": "Journal of Developmental Origins of Health and Disease",
+      "url": "https://doi.org/10.1017/S2040174421000453",
+      "doi": "10.1017/S2040174421000453",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Early life programming"
+      ]
+    },
+    {
+      "year": 2021,
+      "title": "Early life factors and COVID-19 infection in England: a prospective analysis of UK Biobank participants",
+      "authors": "**Didikoglu A.**, et al.",
+      "journal": "Early Human Development",
+      "url": "https://doi.org/10.1016/j.earlhumdev.2021.105326",
+      "doi": "10.1016/j.earlhumdev.2021.105326",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Early life programming"
+      ]
+    },
+    {
+      "year": 2020,
+      "title": "Epigenetic regulation of BMAL1 with sleep disturbances and Alzheimer’s disease",
+      "authors": "Bethany H., **Didikoglu A.**, et al.",
+      "journal": "Journal of Alzheimer's Disease",
+      "url": "https://doi.org/10.3233/JAD-200634",
+      "doi": "10.3233/JAD-200634",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Sleep health"
+      ]
+    },
+    {
+      "year": 2020,
+      "title": "Interactions between season of birth, chronological age and genetic polymorphisms in determining later-life chronotype",
+      "authors": "**Didikoglu A.**, et al.",
+      "journal": "Mechanisms of Ageing and Development",
+      "url": "https://doi.org/10.1016/j.mad.2020.111253",
+      "doi": "10.1016/j.mad.2020.111253",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Early life programming",
+        "Sleep & ageing"
+      ]
+    },
+    {
+      "year": 2020,
+      "title": "Seasonality and season of birth effect in the UK Biobank cohort",
+      "authors": "**Didikoglu A.**, et al.",
+      "journal": "American Journal of Human Biology",
+      "url": "https://doi.org/10.1002/ajhb.23417",
+      "doi": "10.1002/ajhb.23417",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Early life programming"
+      ]
+    },
+    {
+      "year": 2019,
+      "title": "Longitudinal change of sleep timing: association between chronotype and longevity in older adults",
+      "authors": "**Didikoglu A.**, et al.",
+      "journal": "Chronobiology International",
+      "url": "https://doi.org/10.1080/07420528.2019.1641111",
+      "doi": "10.1080/07420528.2019.1641111",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Sleep & ageing",
+        "Sleep health"
+      ]
+    },
+    {
+      "year": 2019,
+      "title": "Longitudinal sleep efficiency in the elderly and its association with health",
+      "authors": "**Didikoglu A.**, et al.",
+      "journal": "Journal of Sleep Research",
+      "url": "https://doi.org/10.1111/jsr.12898",
+      "doi": "10.1111/jsr.12898",
+      "kind": "article",
+      "altmetric_handle": "",
+      "tags": [
+        "Sleep & ageing",
+        "Sleep health"
+      ]
+    },
+    {
+      "year": 2026,
+      "title": "Evaluating the melanopsin stimulus potential of classrooms under short-wavelength-enriched LED light",
+      "authors": "Celik M., **Didikoglu A.**, et al.",
+      "journal": "Proceedings of CESBP 2025 - 6th Central European Symposium on Building Physics",
+      "url": "https://doi.org/10.1007/978-3-032-14019-7_79",
+      "doi": "10.1007/978-3-032-14019-7_79",
+      "kind": "proceeding",
+      "altmetric_handle": "",
+      "tags": [
+        "Lighting & education"
+      ]
+    },
+    {
+      "year": 2024,
+      "title": "Ecological light pollution: a pilot study of species-specific quantification",
+      "authors": "Kervan F.M., ..., **Didikoglu A.**.",
+      "journal": "BALKANLIGHT’2024 Conference - Future of Lighting: Efficient and Intelligent",
+      "url": "https://polen.itu.edu.tr/items/39d5b23f-016c-45d4-84c3-99988c58822d",
+      "doi": "",
+      "kind": "proceeding",
+      "altmetric_handle": "",
+      "tags": [
+        "Quantification of light"
+      ]
+    }
+  ]
+}

@@ -1,128 +1,112 @@
 ---
-editor_options: 
-  markdown: 
-    wrap: 72
-output: 
+title: "Data & resources"
+output:
   html_document:
-    toc: true
-    toc_float: true
-    toc_depth: 2
+    toc: false
+    css:
+      - assets/site.css
+      - assets/resources.css
 ---
 
 ```{=html}
-<script type='text/javascript' src='https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js'></script>
+<div class="resource-library">
+<nav class="resource-nav" aria-label="Resource sections">
+<a href="#toolboxes">Toolboxes</a><a href="#package">Package</a><a href="#research-data">Research data</a><a href="#hardware">Hardware</a>
+</nav>
+
+<section id="toolboxes" class="resource-section" aria-labelledby="toolboxes-title">
+<div class="resource-heading"><h2 id="toolboxes-title">Toolboxes</h2><span>Interactive light exposure calculators</span></div>
+<div class="toolbox-grid">
+<article class="toolbox-card toolbox-species">
+<div class="toolbox-top"><span class="resource-label">SPECIES &amp; PHOTORECEPTORS</span>
+<svg class="toolbox-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M5 32s10-17 27-17 27 17 27 17-10 17-27 17S5 32 5 32Z"/><circle cx="32" cy="32" r="9"/><path d="M32 3v7M12 8l4 6M52 8l-4 6M32 54v7"/></svg></div>
+<h3>Species-specific light exposure calculator</h3>
+<p>Translate spectral irradiance measurements into species-specific and photoreceptor-specific light exposure metrics.</p>
+<a class="toolbox-action" href="https://alphaopics.shinyapps.io/animal_light_toolbox/" aria-label="Open species-specific light exposure calculator">Open toolbox <span aria-hidden="true">↗</span></a>
+</article>
+<article class="toolbox-card toolbox-ecology">
+<div class="toolbox-top"><span class="resource-label">LIGHT &amp; ECOLOGY</span>
+<svg class="toolbox-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M14 49C2 20 31 10 54 8c-2 25-10 49-35 43M10 58l32-35M21 46l-1-17M30 37l17-1"/><path d="M7 9v8M3 13h8M53 46v8M49 50h8"/></svg></div>
+<h3>Ecological light exposure calculator</h3>
+<p>Quantify biologically relevant light exposure for ecological applications, using your spectral irradiance measurements.</p>
+<a class="toolbox-action" href="https://alphaopics.shinyapps.io/ecological_light_toolbox/" aria-label="Open ecological light exposure calculator">Open toolbox <span aria-hidden="true">↗</span></a>
+</article>
+</div>
+</section>
+
+<section id="package" class="resource-section" aria-labelledby="package-title">
+<div class="resource-heading"><h2 id="package-title">Package</h2><span>Light exposure analysis in R</span></div>
+<article class="package-card">
+<div class="package-monogram" aria-hidden="true">R</div>
+<div class="package-copy"><p class="resource-label">ALPHAOPICS</p><h3>Species and photoreceptor-specific light exposure measurement in mammals</h3>
+<p>An R package for calculating light exposure metrics specific to mammalian species and their photopigments.</p>
+<a class="resource-link" href="https://github.com/altugdidikoglu/alphaopics">Explore package on GitHub <span aria-hidden="true">↗</span></a></div>
+</article>
+</section>
+
+<section id="research-data" class="resource-section" aria-labelledby="research-data-title">
+<div class="resource-heading"><h2 id="research-data-title">Research data</h2><span>Datasets, analysis code &amp; supporting materials</span></div>
+<div class="dataset-grid">
+<article class="dataset-card">
+<p class="resource-label">MELIDOS · TÜRKİYE</p>
+<h3>Personal light exposure dataset for Izmir, Türkiye</h3>
+<p>Personal light exposure data from the Izmir field site of the MeLiDos study. Collected by Izmir Institute of Technology (IZTECH), with further processing and analysis by the Translational Sensory &amp; Circadian Neuroscience Unit (TSCN). The study protocol is described in Guidolin et al., 2024.</p>
+<div class="resource-actions"><a href="https://zenodo.org/records/16638739">Dataset on Zenodo <span aria-hidden="true">↗</span></a><a href="https://github.com/MeLiDosProject">MeLiDos on GitHub <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="dataset-card">
+<p class="resource-label">LIGHT &amp; SLEEP</p>
+<h3>Light exposure and sleep architecture in real-world settings</h3>
+<p>Data files, R analysis scripts and documentation accompanying the study of everyday light exposure and sleep architecture.</p>
+<div class="resource-actions"><a href="https://github.com/altugdidikoglu/light-sleep-inreallife">Data &amp; code on GitHub <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="dataset-card">
+<p class="resource-label">WEARABLE LIGHT MONITORING</p>
+<h3>UK wearable light dataset</h3>
+<p>A harmonised collection of personal light exposure, sleep and subjective sleepiness data from Manchester, UK, bringing together multiple phases of the study.</p>
+<div class="resource-actions"><a href="https://github.com/altugdidikoglu/UK_Wearable_Light_Dataset">Dataset on GitHub <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="dataset-card">
+<p class="resource-label">LIGHT &amp; COGNITION</p>
+<h3>Relationships between light exposure and aspects of cognitive function in everyday life</h3>
+<p>Analysis scripts for the study of light exposure and cognitive function in UK adults. The accompanying data archive includes manuscript figures and tables.</p>
+<div class="resource-actions"><a href="https://github.com/altugdidikoglu/light-cognition-inreallife">Code on GitHub <span aria-hidden="true">↗</span></a><a href="https://doi.org/10.48420/28911977.v1">Dataset on Figshare <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="dataset-card">
+<p class="resource-label">LIGHT &amp; SLEEP</p>
+<h3>Associations between light exposure and sleep timing and sleepiness while awake in a sample of UK adults in everyday life</h3>
+<p>Raw research data supporting the study of everyday light exposure, sleep timing and waking sleepiness.</p>
+<div class="resource-actions"><a href="https://doi.org/10.48420/23786238.v1">Dataset on Figshare <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="dataset-card">
+<p class="resource-label">BRIGHTER TIME</p>
+<h3>Cognitive task performance and illuminance collected by a smartphone app</h3>
+<p>Everyday measurements of cognitive performance and illuminance collected with the Brighter Time smartphone app.</p>
+<div class="resource-actions"><a href="https://doi.org/10.48420/20212265.v1">Dataset on Figshare <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="dataset-card dataset-wide">
+<p class="resource-label">EARLY LIFE &amp; EPIGENETICS</p>
+<h3>The effect of season of birth on brain epigenome-wide DNA methylation of older adults</h3>
+<p>Epigenome-wide DNA methylation summary statistics, organised by brain region and comparison.</p>
+<div class="dataset-comparisons">
+<a href="https://doi.org/10.48420/14680281.v1"><strong>Inferior temporal gyrus</strong><span>Short vs. long photoperiod season of birth</span><span class="comparison-action">View dataset ↗</span></a>
+<a href="https://doi.org/10.48420/14680170.v1"><strong>Hypothalamus</strong><span>Short vs. long photoperiod season of birth</span><span class="comparison-action">View dataset ↗</span></a>
+<a href="https://doi.org/10.48420/14679996.v1"><strong>Between brain regions</strong><span>Hypothalamus vs. inferior temporal gyrus</span><span class="comparison-action">View dataset ↗</span></a>
+</div>
+</article>
+</div>
+</section>
+
+<section id="hardware" class="resource-section" aria-labelledby="hardware-title">
+<div class="resource-heading"><h2 id="hardware-title">Hardware</h2><span>Wearable light sensing</span></div>
+<article class="hardware-card">
+<div><p class="resource-label">SPECTRAWEAR</p><h3>Spectrawear wearable light sensor</h3><p>Development files for a wearable light monitoring device, from circuit design and firmware to its enclosure and companion app.</p><a class="resource-link" href="https://github.com/Non-Invasive-Bioelectronics-Lab/Wearable_Light_Sensor_Public">Explore hardware repository <span aria-hidden="true">↗</span></a></div>
+<dl class="hardware-components">
+<div><dt>Electronics</dt><dd>FR4 PCB and schematics for the sensor and programming/debugging adaptor.</dd></div>
+<div><dt>Firmware</dt><dd>Environment and Arduino IDE setup for the BL652 Bluetooth module/MCU.</dd></div>
+<div><dt>Enclosure</dt><dd>SolidWorks designs and STL files for 3D printing.</dd></div>
+<div><dt>Android app</dt><dd>Customised Bluefruit LE Connect source code and APK.</dd></div>
+</dl>
+</article>
+</section>
+</div>
 ```
-
-<hr>
-
-# Research data
-
-<hr>
-
--   **Personal light exposure dataset for Izmir, Türkiye**
-
-<https://zenodo.org/records/16638739>
-
-This repository contains the comprehensive dataset for the MeLiDos field study site of Izmir, Türkiye. Data were collected by Izmir Institute of Technology (IZTECH) and are further processed and analysed by the Translational Sensory & Circadian Neuroscience Unit (TSCN). A detailed description of the experiment is available in Guidolin et al., 2024.
-
-<hr>
-
--   **UK Wearable light dataset**
-
-<https://github.com/altugdidikoglu/UK_Wearable_Light_Dataset>
-
-The dataset provided here is a combined and harmonised collection of personal light exposure, sleep, and subjective sleepiness data from Manchester, UK, spanning multiple phases of the study.
-
-<hr>
-
--   **Relationships Between Light Exposure and Aspects of Cognitive Function in Everyday Life**
-
-<https://github.com/altugdidikoglu/light-cognition-inreallife>
-
-This repository contains the analysis scripts for a study investigating the relationships between light exposure and various aspects of cognitive function in everyday life among UK adults.
-
-<https://doi.org/10.48420/28911977.v1>
-
-This repository contains the data and manuscript figure and table files for this study.
-
-<hr>
-
--   **Associations between light exposure and sleep timing and sleepiness while awake in a sample of UK adults in everyday life**
-
-<https://doi.org/10.48420/23786238.v1>
-
-This repository contains the raw data of this research paper.
-
-<hr>
-
--   **Cognitive task performance and illuminance collected by a smartphone app**
-
-<https://doi.org/10.48420/20212265.v1>
-
-Data was collected by a smartphone app (Brighter Time) to capture measures of cognitive performance and light exposure during everyday life.
-
-<hr>
-
--   **The Effect of Season of Birth on Brain Epigenome-Wide DNA Methylation of Older Adults**
-
-<https://doi.org/10.48420/14680281.v1>
-
-Epigenome-wide DNA methylation summary statistics (Inferior Temporal Gyrus - Short photoperiod season of birth vs. Long photoperiod season of birth).
-
-<https://doi.org/10.48420/14680170.v1>
-
-Epigenome-wide DNA methylation summary statistics (Hypothalamus - Short photoperiod season of birth vs. Long photoperiod season of birth).
-
-<https://doi.org/10.48420/14679996.v1>
-
-Epigenome-wide DNA methylation summary statistics (Hypothalamus vs. Inferior Temporal Gyrus).
-
-<hr>
-
-<br><br><br>
-
-<hr>
-
-# Software
-
-<hr>
-
--   **Species and photoreceptor-specific light exposure measurement in mammals**
-
-<https://github.com/altugdidikoglu/alphaopics>
-
-R package to calculate mammal species and photopigment specific light exposures
-
-<hr>
-
--   **Species-specific light exposure calculator**
-
-<https://alphaopics.shinyapps.io/animal_light_toolbox/>
-
-This toolbox is designed to compute species-specific and photoreceptor-specific light exposure metrics using your spectral irradiance measurements. 
-
-<hr>
-
--   **Ecological light exposure calculator**
-
-<https://alphaopics.shinyapps.io/ecological_light_toolbox/>
-
-This toolbox is designed to compute ecological light exposure metrics (biological light detection) using your spectral irradiance measurements. 
-
-<hr>
-
-<br><br><br>
-
-<hr>
-
-# Hardware
-
-<hr>
-
--   **Spectrawear wearable light sensor**
-
-<https://github.com/Non-Invasive-Bioelectronics-Lab/Wearable_Light_Sensor_Public>
-
-This folder contains the development files of the wearable light monitoring device. Hardware (FR4): PCB and schematic design of the device, PCB and schematic design of the programming/debugging adaptor. Firmware: Instructions on how to set up the environment and configure the Arduino IDE to support BL652 Bluetooth module/MCU. Device enclosure: SolidWorks design files + .stl files for direct 3D printing. Customised companion android app, Bluefruit LE connect (source code + .apk file).
-
-<hr>

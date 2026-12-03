@@ -1,82 +1,59 @@
 ---
-editor_options: 
-  markdown: 
-    wrap: 72
-output: 
+title: "Translational Chronobiology Laboratory"
+output:
   html_document:
-    toc: true
-    toc_float: true
-    toc_depth: 2
+    toc: false
+    css:
+      - assets/site.css
+      - assets/resources.css
+      - assets/team.css
 ---
 
-![](img/logo.png){width="294"} 
-
-<hr>
-
-# Team
-
-<hr>
-
-## Postgraduate Students
-
-<hr>
-
--   **Cansu Ozkucukler**<br>
-
--   **Meric Celik**<br>
-
--   **Sena Gulsum Akgun**<br>
-
-<hr>
-
-
-## Undergraduate Research Students
-
-<hr>
-
--   **Burcu Gemici**<br>
-
--   **Zeynep Kayar**<br>
-
--   **Nilufer Bilgin**<br>
-
--   **Berna Alkan**<br>
-
--   **Ece Vahide Zeybek**<br>
-
-<hr>
-
-## Alumni
-
-<hr>
-
--   **Berkay Ekinci**<br> previously: Undergraduate Research
-    Student<br> next: Izmir Institute of Technology<br> [personal
-    page](https://www.linkedin.com/in/berkayekinci/)
-
--   **Esin Simge Guler**<br> previously: Undergraduate Research
-    Student<br> next: Heidelberg University<br> [personal
-    page](https://www.linkedin.com/in/esin-simge-g%C3%BCler-15593824b/)
-
--   **Halil Kaan Turk**<br> previously: Undergraduate Research
-    Student<br> now: University of Tubingen<br> [personal
-    page](https://www.linkedin.com/in/halil-kaan-t%C3%BCrk-33396a1b7/)
-
--   **Onur Bayram**<br> previously: Undergraduate Research Student<br>
-    next: University of Vienna<br> [personal
-    page](https://www.linkedin.com/in/obito/)
-
--   **Aleyna Nur Erim**<br> previously: Undergraduate Research
-    Student<br> next: University of Helsinki<br> [personal
-    page](https://www.linkedin.com/in/aleynanurerim/)
-
--   **Furkan Mert Kervan**<br> previously: Undergraduate Research
-    Student<br> next: Izmir Institute of Technology<br> [personal
-    page](https://www.linkedin.com/in/furkan-mert-kervan-b0020b199/)
-
--   **Eray Yildiz**<br> previously: Undergraduate Research
-    Student<br> next: The University of Bonn <br> [personal
-    page](https://www.linkedin.com/in/eray-y%C4%B1ld%C4%B1z-b0857a204/?originalSubdomain=tr)
-
-<hr>
-
+```{=html}
+<div class="resource-library team-library">
+<div class="team-intro">
+<img class="team-logo" src="img/logo.png" alt="" width="294">
+<section class="team-invitation" aria-labelledby="open-positions-title">
+<p class="resource-label">TEAM</p>
+<h2 id="open-positions-title">Open positions</h2>
+<p>Anyone interested in joining the group or collaborating is welcome to contact us.</p>
+</section>
+</div>
+<nav class="resource-nav" aria-label="Team sections">
+<a href="#masters-students">Master’s students</a><a href="#phd-students">PhD students</a><a href="#undergraduate-students">Undergraduate research students</a><a href="#alumni">Alumni</a>
+</nav>
+<section id="masters-students" class="resource-section" aria-labelledby="masters-title">
+<div class="resource-heading"><h2 id="masters-title">Master’s students</h2></div>
+<div class="team-grid">
+<article class="team-card"><h3>Cansu Ozkucukler</h3></article>
+<article class="team-card"><h3>Devishi Audich</h3></article>
+<article class="team-card"><h3>Ashleigh Netherwood</h3></article>
+<article class="team-card"><h3>Eleanor Woods</h3></article>
+</div>
+</section>
+<section id="phd-students" class="resource-section" aria-labelledby="phd-title">
+<div class="resource-heading"><h2 id="phd-title">PhD students</h2></div>
+</section>
+<section id="undergraduate-students" class="resource-section" aria-labelledby="undergraduate-title">
+<div class="resource-heading"><h2 id="undergraduate-title">Undergraduate research students</h2></div>
+<div class="team-grid"><article class="team-card"><h3>Berna Alkan</h3></article></div>
+</section>
+<section id="alumni" class="resource-section" aria-labelledby="alumni-title">
+<div class="resource-heading"><h2 id="alumni-title">Alumni</h2></div>
+<div class="team-grid">
+<article class="team-card"><h3>Sena Gulsum Akgun</h3><p>Previously: Master’s student</p><a class="resource-link" href="https://www.linkedin.com/in/sena-g%C3%BCls%C3%BCm-a-a563b015b/">Personal page <span aria-hidden="true">↗</span></a></article>
+<article class="team-card"><h3>Meric Celik</h3><p>Previously: Master’s student</p><a class="resource-link" href="https://www.linkedin.com/in/meri%C3%A7-%C3%A7elik-727b21168/">Personal page <span aria-hidden="true">↗</span></a></article>
+<article class="team-card"><h3>Burcu Gemici</h3><p>Previously: Undergraduate research student</p><a class="resource-link" href="https://www.linkedin.com/in/burcu-gemici-2a1330425/">Personal page <span aria-hidden="true">↗</span></a></article>
+<article class="team-card"><h3>Zeynep Kayar</h3><p>Previously: Undergraduate research student</p><a class="resource-link" href="https://www.linkedin.com/in/zeynepkayar/">Personal page <span aria-hidden="true">↗</span></a></article>
+<article class="team-card"><h3>Nilufer Bilgin</h3><p>Previously: Undergraduate research student</p><a class="resource-link" href="https://www.linkedin.com/in/nil%C3%BCfer-bilgin-56618a221/">Personal page <span aria-hidden="true">↗</span></a></article>
+<article class="team-card"><h3>Berkay Ekinci</h3><p>Previously: Undergraduate research student</p><a class="resource-link" href="https://www.linkedin.com/in/berkayekinci/">Personal page <span aria-hidden="true">↗</span></a></article>
+<article class="team-card"><h3>Esin Simge Guler</h3><p>Previously: Undergraduate research student</p><a class="resource-link" href="https://www.linkedin.com/in/esin-simge-g%C3%BCler-15593824b/">Personal page <span aria-hidden="true">↗</span></a></article>
+<article class="team-card"><h3>Halil Kaan Turk</h3><p>Previously: Undergraduate research student</p><a class="resource-link" href="https://www.linkedin.com/in/kaan-t%C3%BCrk-33396a1b7/">Personal page <span aria-hidden="true">↗</span></a></article>
+<article class="team-card"><h3>Onur Bayram</h3><p>Previously: Undergraduate research student</p><a class="resource-link" href="https://www.linkedin.com/in/obito/">Personal page <span aria-hidden="true">↗</span></a></article>
+<article class="team-card"><h3>Aleyna Nur Erim</h3><p>Previously: Undergraduate research student</p><a class="resource-link" href="https://www.linkedin.com/in/aleynanurerim/">Personal page <span aria-hidden="true">↗</span></a></article>
+<article class="team-card"><h3>Furkan Mert Kervan</h3><p>Previously: Undergraduate research student</p><a class="resource-link" href="https://www.linkedin.com/in/furkan-mert-kervan-b0020b199/">Personal page <span aria-hidden="true">↗</span></a></article>
+<article class="team-card"><h3>Eray Yildiz</h3><p>Previously: Undergraduate research student</p><a class="resource-link" href="https://www.linkedin.com/in/eray-y%C4%B1ld%C4%B1z-b0857a204/?originalSubdomain=tr">Personal page <span aria-hidden="true">↗</span></a></article>
+</div>
+</section>
+</div>
+```

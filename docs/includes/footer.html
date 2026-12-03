@@ -1,0 +1,27 @@
+<footer class="site-footer">
+  <span>Altug Didikoglu · Translational Chronobiology Laboratory</span>
+  <a href="#" aria-label="Back to top of page">Back to top ↑</a>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.documentElement.lang = 'en';
+  var main = document.querySelector('.toc-content') || document.querySelector('.main-container');
+  main.id = 'main-content';
+  main.setAttribute('role', 'main');
+  main.setAttribute('tabindex', '-1');
+  var skip = document.createElement('a');
+  skip.href = '#main-content'; skip.className = 'skip-link'; skip.textContent = 'Skip to content';
+  document.body.prepend(skip);
+  var toggle = document.querySelector('.navbar-toggle');
+  if (toggle) { toggle.setAttribute('aria-label', 'Toggle navigation'); toggle.setAttribute('aria-controls', 'navbar'); toggle.setAttribute('aria-expanded', 'false'); }
+  document.querySelectorAll('p').forEach(function(p) { if (!p.textContent.trim() && p.querySelector('br') && !p.querySelector('img,iframe,a')) p.hidden = true; });
+  document.querySelectorAll('iframe').forEach(function(frame) {
+    if (!frame.title) frame.title = 'Research presentation';
+    frame.loading = 'lazy';
+  });
+  document.querySelectorAll('a[target="_blank"]').forEach(function(a) { a.rel = 'noopener noreferrer'; });
+  document.querySelectorAll('.navbar-nav a').forEach(function(a) {
+    if (a.getAttribute('href') === (location.pathname.split('/').pop() || 'index.html')) a.setAttribute('aria-current', 'page');
+  });
+});
+</script>

@@ -1,118 +1,83 @@
 ---
-editor_options: 
-  markdown: 
-    wrap: 72
-output: 
+title: "Research"
+output:
   html_document:
-    toc: true
-    toc_float: true
-    toc_depth: 1
+    toc: false
+    css:
+      - assets/site.css
+      - assets/resources.css
+      - assets/projects.css
 ---
 
-<hr>
+```{=html}
+<div class="resource-library research-library">
+<nav class="resource-nav" aria-label="Research sections">
+<a href="#research-areas">Research areas</a><a href="#data-networks">Data resources &amp; networks</a><a href="#grants">Grants</a>
+</nav>
 
-# Join Our Sleep and Circadian Sciences Research!
+<section id="research-areas" class="resource-section" aria-labelledby="research-areas-title">
+<div class="resource-heading"><h2 id="research-areas-title">Research areas</h2></div>
+<div class="domain-grid">
+<article class="domain-card">
+<span class="domain-number" aria-hidden="true">01</span>
+<h3>Better light exposure metrics for all species</h3>
+<p>Developing and standardising biologically relevant measures of light exposure across species. This work connects photoreceptor sensitivity with practical lighting metrics to support the health and welfare of companion, farm and laboratory animals, while improving how we quantify ecological light pollution and its implications for conservation.</p>
+</article>
+<article class="domain-card">
+<span class="domain-number" aria-hidden="true">02</span>
+<h3>Measuring light exposure and sensitivity in everyday life</h3>
+<p>Understanding how everyday light exposure relates to sleep, behaviour, mood and cognition through wearable melanopic light sensors and mobile assessments. A complementary focus is individual variation in light sensitivity: how to measure it reliably, understand its biological basis and characterise its behavioural consequences.</p>
+</article>
+<article class="domain-card">
+<span class="domain-number" aria-hidden="true">03</span>
+<h3>Acute non-visual effects of light</h3>
+<p>Investigating how light influences cognition, mood and neuroendocrine function beyond vision. Controlled laboratory approaches combine eye-tracking, pupillometry, psychophysics, cognitive tasks and validated questionnaires to examine immediate responses to the timing, intensity and spectrum of light.</p>
+</article>
+<article class="domain-card">
+<span class="domain-number" aria-hidden="true">04</span>
+<h3>Optimising light exposure in the built environment</h3>
+<p>Exploring how lighting in homes, workplaces, educational settings and other indoor environments can support sleep, cognitive performance and well-being. This domain considers the timing, spectrum and intensity of light alongside patterns of occupancy and use, linking biological evidence with the design of healthier everyday spaces.</p>
+</article>
+<article class="domain-card">
+<span class="domain-number" aria-hidden="true">05</span>
+<h3>Understanding personal light exposure behaviour globally</h3>
+<p>Examining lighting behaviour across cultural, climatic, environmental and socioeconomic settings. Qualitative and quantitative approaches bring together lived experiences, daily practices and measured exposure to identify what shapes personal light environments—and where feasible changes could improve them.</p>
+</article>
+<article class="domain-card">
+<span class="domain-number" aria-hidden="true">06</span>
+<h3>Cultural adaptation in sleep and circadian research</h3>
+<p>Translating, validating and culturally adapting tools for assessing sleep and circadian rhythms. Attention to differences in behaviour, environment and interpretation supports meaningful comparisons across populations and strengthens the reproducibility and global relevance of the field.</p>
+</article>
+<article class="domain-card domain-wide">
+<span class="domain-number" aria-hidden="true">07</span>
+<h3>Enhancing health and ageing through better rhythms and environments</h3>
+<p>Understanding how ageing trajectories in sleep, circadian rhythms, light exposure and eating behaviour interact with environmental factors, health, cognition and mood. A lifespan perspective helps identify modifiable patterns and environments that could inform interventions to support healthier ageing.</p>
+</article>
+</div>
+</section>
 
-<hr>
+<section id="data-networks" class="resource-section" aria-labelledby="data-networks-title">
+<div class="resource-heading"><h2 id="data-networks-title">Data resources &amp; research networks</h2></div>
+<div class="network-grid">
+<article class="network-card"><p class="resource-label">GLOBAL LIGHT DATA</p><h3>The Global Light Commons</h3><p>Open, standards-based infrastructure for harmonising real-world light-exposure and optical radiation data and supporting globally relevant light-and-health research.</p><a class="resource-link" href="https://globallightcommons.org/about/">Explore Global Light Commons <span aria-hidden="true">↗</span></a></article>
+<article class="network-card"><p class="resource-label">PERSONAL LIGHT EXPOSURE</p><h3>MeLiDos</h3><p>A prospective, multicentre, cross-sectional study of personal light exposure. Funded by the European Partnership on Metrology, co-financed by the European Union’s Horizon programme.</p><a class="resource-link" href="https://github.com/MeLiDosProject">Explore MeLiDos <span aria-hidden="true">↗</span></a></article>
+<article class="network-card"><p class="resource-label">GLOBAL DAYLIGHT EXPOSURE</p><h3>Daylight Academy</h3><p>Toward a globally representative dataset of personal daylight exposure through capacity building and a micro-grant initiative.</p><a class="resource-link" href="https://daylight.academy/projects/toward-a-globally-representative-dataset-of-personal-daylight-exposure-capacity-building-and-micro-grant-initiative/">Explore the initiative <span aria-hidden="true">↗</span></a></article>
+<article class="network-card"><p class="resource-label">POPULATION HEALTH</p><h3>UK Biobank</h3><p>A large-scale biomedical resource connecting genetic, lifestyle and health information for research into the determinants of health and disease.</p><a class="resource-link" href="https://www.ukbiobank.ac.uk/use-our-data/">Data access information <span aria-hidden="true">↗</span></a></article>
+<article class="network-card"><p class="resource-label">LONGITUDINAL AGEING</p><h3>English Longitudinal Study of Ageing (ELSA)</h3><p>Longitudinal data on health, economic circumstances, social relationships and cognition, supporting research into how people age in England.</p><a class="resource-link" href="https://www.elsa-project.ac.uk/accessing-elsa-data">Data access information <span aria-hidden="true">↗</span></a></article>
+<article class="network-card"><p class="resource-label">LONGITUDINAL AGEING</p><h3>Manchester Cognitive Ageing Cohort</h3><p>Long-term cognitive and health data supporting research into individual differences and changes in cognition during ageing.</p><a class="resource-link" href="https://www.tandfonline.com/doi/abs/10.1080/13825580490511116">Cohort overview <span aria-hidden="true">↗</span></a></article>
+</div>
+</section>
 
-Are you passionate about sleep and circadian sciences? If you live in
-Izmir, Turkey, and are curious about your light exposure and sleep
-patterns, we invite you to volunteer in our research. Participate in our
-questionnaires or field studies to contribute to groundbreaking
-discoveries.
+<section id="grants" class="resource-section" aria-labelledby="grants-title">
+<div class="resource-heading"><h2 id="grants-title">Grants</h2></div>
+<div class="grant-list">
+<article class="grant-row"><p class="grant-date">2025–2027</p><div><h3>Daylight Academy — A VELUX STIFTUNG initiative</h3><p>Toward a globally representative dataset of personal daylight exposure: capacity building and micro-grant initiative</p></div></article>
+<article class="grant-row"><p class="grant-date">2024–2026</p><div><h3>IZTECH-ADEP</h3><p>Development of a multi-spectrum display for home-based light testing and therapies</p></div></article>
+<article class="grant-row"><p class="grant-date">2024–2025</p><div><h3>TÜBİTAK-1002</h3><p>Measurement of light exposure in daily life using wearable light loggers</p></div></article>
+<article class="grant-row"><p class="grant-date">2022–2023</p><div><h3>The University of Manchester Research Collaboration Fund</h3><p>Measuring effects of light exposure on activity, sleep and human performance</p></div></article>
+<article class="grant-row"><p class="grant-date">2022</p><div><h3>UKRI BBSRC — ICURe Lean Launch Programme</h3><p>Animal-centric approach to measuring light intensity</p></div></article>
+</div>
+</section>
 
-**Contact us today to explore these exciting opportunities!**
-
-<hr>
-
-<br><br><br>
-
-<hr>
-
-# Research areas
-
-<hr>
-
--   **Better Light Exposure Metrics for All Species**
-
-This project focuses on developing and standardizing light-exposure measurement methods tailored to different species. Our goal is to improve and regulate lighting conditions for pets, farm animals, and laboratory animals to support their health and well-being. We also aim to quantify and evaluate ecological light-pollution metrics to better understand environmental impacts, ultimately contributing to more effective conservation strategies.
-
--   **Measuring Light Exposure and Sensitivities in Everyday Life**
-
-This project develops wearable melanopic lux monitors to capture personal light exposure in real-world environments. In parallel, we are creating mobile applications to collect data on sleep, behavior, mood, and cognition. This integrated approach enables us to examine how daily light exposure influences multiple aspects of life. We additionally investigate inter-individual differences in light sensitivity and work toward establishing more accurate ways to measure these sensitivities, their biological foundations, and their behavioral consequences.
-
--   **Acute Non-Visual Effects of Light**
-
-This laboratory-based project investigates the immediate non-visual effects of precisely controlled light stimuli on cognition, mood, and neuroendocrine function. Our work combines eye-tracking, pupillometry, psychophysics, computerized cognitive tasks, and validated surveys to build a comprehensive picture of how light acutely influences the human brain and behavior.
-
--   **Optimizing Light Exposure in Educational Environments**
-
-This project aims to enhance cognitive performance and promote healthier sleep patterns by optimizing lighting conditions in educational settings. By tailoring the timing, spectrum, and intensity of light, we seek to create learning environments that support both academic success and overall well-being.
-
--   **Cultural Adaptation in Sleep and Circadian Research**
-
-This project focuses on translating, validating, and culturally adapting sleep and circadian assessment tools. By accounting for cultural differences in behavior, environment, and interpretation, we aim to strengthen meta-science practices and improve the reproducibility and global applicability of circadian and sleep research.
-
--   **Enhancing Health and Aging through Better Rhythm**
-
-The project aims to investigate the associations between aging trajectories of sleep patterns, circadian rhythms, lighting and feeding behaviour, health, cognition, and mood. By understanding these relationships, the project seeks to develop targeted interventions that promote healthier aging.
-
-<hr>
-
-<br><br><br>
-
-<hr>
-
-# Collaborations
-
-<hr>
-
--   MeLiDos - A prospective, multi-centric, cross-sectional cohort study
-    to assess personal light exposure; funded by the European
-    Partnership on Metrology, co-financed by the European Union’s
-    Horizon. <https://www.melidos.eu/>
-
--   DLA - Toward a globally representative dataset of personal daylight exposure. <https://daylight.academy/projects/toward-a-globally-representative-dataset-of-personal-daylight-exposure-capacity-building-and-micro-grant-initiative/>
-
-<hr>
-
-<br><br><br>
-
-<hr>
-
-# Open positions
-
-<hr>
-
-Anyone interested in joining the group or collaborating is welcome to
-contact us.
-
-<hr>
-
-<br><br><br>
-
-<hr>
-
-# Grants
-
-<hr>
-
--   **Daylight Academy - A VELUX STIFTUNG initiative (2025-2027):** Toward a globally representative dataset of personal daylight exposure: capacity building and micro-grant initiative
-    
--   **IZTECH-AUDP (2024-2026):** Development of a multi-spectrum display
-    for home-based light testing and therapies
-
--   **TUBITAK-2209A (2024-2025):** Turkish translation of Light Exposure Behaviour Assesment (LEBA) and study of its validity and reliability
-    
--   **TUBITAK-2209A (2024-2025):** Effect of Circadian Lighting Conditions on Photodormancy and Germination in Beans
-
--   **TUBITAK-1002 (2024-2025):** Measurement of Light Exposure in Daily
-    Life Using Wearable Light Loggers
-
--   **The University of Manchester Research Collaboration Fund (2022-2023):** Measuring Effects of Light Exposure on Activity,
-    Sleep and Human Performance
-
--   **UKRI BBSRC - ICURe Lean Launch Programme (2022):** Animal-centric
-    approach to measuring light intensity
-
-<hr>
+</div>
+```

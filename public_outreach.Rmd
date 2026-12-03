@@ -1,304 +1,74 @@
 ---
-editor_options: 
-  markdown: 
-    wrap: 72
-output: 
+title: "Public outreach"
+output:
   html_document:
-    toc: true
-    toc_float: true
-    toc_depth: 1
+    toc: false
+    css:
+      - assets/site.css
+      - assets/resources.css
+      - assets/outreach.css
 ---
 
-<hr>
+```{=html}
+<div class="resource-library outreach-library">
+<nav class="resource-nav" aria-label="Outreach sections"><a href="#online-talks">Watch online</a><a href="#activities">Recent activities</a><a href="#scientific-presentations">Scientific presentations</a><a href="#media">In the media</a></nav>
+<section id="online-talks" class="resource-section" aria-labelledby="online-title">
+<div class="resource-heading"><h2 id="online-title">Watch online</h2></div>
+<div class="talk-grid">
+<article class="talk-card"><div class="talk-copy"><p class="resource-label">OCTOBER 2025 · CURRENT TOPICS IN SLEEP &amp; CIRCADIAN HEALTH</p><h3>Monitoring real-world light exposure and its impact on sleep health</h3></div><iframe src="https://www.youtube.com/embed/ZO7NTiKYJcA" title="Monitoring real-world light exposure and its impact on sleep health" loading="lazy" allowfullscreen></iframe><a class="resource-link" href="https://www.youtube.com/watch?v=ZO7NTiKYJcA">Watch on YouTube ↗</a></article>
+<article class="talk-card"><div class="talk-copy"><p class="resource-label">SEPTEMBER 2025 · RESEARCH ROUNDTABLE &amp; SYMPOSIUM</p><h3>Considering socioeconomics, language, &amp; social norms in real-world light exposure</h3></div><iframe src="https://www.youtube.com/embed/3INjZD2Fz_Q" title="Considering socioeconomics, language, and social norms in real-world light exposure" loading="lazy" allowfullscreen></iframe><a class="resource-link" href="https://www.youtube.com/watch?v=3INjZD2Fz_Q">Watch on YouTube ↗</a></article>
+</div></section>
+<section id="activities" class="resource-section" aria-labelledby="activities-title"><div class="resource-heading"><h2 id="activities-title">Recent activities</h2></div><ul class="activity-list">
+<li><span class="activity-date">2026-10</span><h3>ERASMUS+ programme researcher visit grant</h3><p>A one-week visit to the Translational Sensory &amp; Circadian Neuroscience Unit, led by Prof. Manuel Spitschan at the Max Planck Institute for Biological Cybernetics in Tübingen and the Technical University of Munich (TUM).</p></li>
+<li><span class="activity-date">2025–2026</span><h3>CIE division reporter</h3><p>International Commission on Illumination · DR6-50: Optimal Spectral Weighting Functions for Biological and Ecological Effects of Environmental Light Pollution.</p><a class="resource-link" href="https://www.cie.co.at/reporter/dr-6-50">Read more <span aria-hidden="true">↗</span></a></li>
+<li><span class="activity-date">2025-05</span><h3>ERASMUS+ programme researcher visit grant</h3><p>A one-week visit to the Translational Sensory &amp; Circadian Neuroscience Unit, led by Prof. Manuel Spitschan at the Max Planck Institute for Biological Cybernetics in Tübingen and the Technical University of Munich (TUM).</p><a class="resource-link" href="https://www.tscnlab.org/news/didikoglu-visit">Read more <span aria-hidden="true">↗</span></a></li>
+<li><span class="activity-date">2025-03</span><h3>Light Metrics for Biology: Light Pollution</h3><p>International workshop · Manchester, UK.</p><a class="resource-link" href="https://cie.co.at/news/4th-manchester-workshop-light-metrics-biology-light-pollution">Read more <span aria-hidden="true">↗</span></a></li>
+<li><span class="activity-date">2023–2026</span><h3>CIE technical committee membership</h3><p>International Commission on Illumination · JTC20: Wearable alpha-opic dosimetry and light logging methods, limitations, device calibration and data schemes.</p><a class="resource-link" href="https://cie.co.at/technicalcommittees/wearable-alpha-opic-dosimetry-and-light-loggingmethods-limitations-device">Read more <span aria-hidden="true">↗</span></a></li>
+<li><span class="activity-date">2023-03</span><h3>Light and circadian rhythms in occupational settings</h3><p>Thomas Ashton Institute for Risk and Regulatory Research workshop · Manchester, UK. A discussion with sector leaders exploring interventions to improve health, well-being and productivity.</p></li>
+<li><span class="activity-date">2023-02</span><h3>Measurement and Standardisation of Lighting for Laboratory Mammals</h3><p>International workshop · Manchester, UK.</p></li>
+<li><span class="activity-date">2023-01</span><h3>Closing the Sleep Gap in Mental Health</h3><p>Manchester, UK. A one-day event for clinicians on treating sleep problems in people with mental health difficulties.</p><a class="resource-link" href="https://www.gmmh.nhs.uk/news/closing-the-sleep-gap-in-mental-health-a-oneday-event-for-clinicians-to-improve-knowledge-of-treating-sleep-problems-in-people-with-mental-health-difficulties-5955/">Read more <span aria-hidden="true">↗</span></a></li>
+</ul></section>
+<section id="scientific-presentations" class="resource-section" aria-labelledby="presentations-title"><div class="resource-heading"><h2 id="presentations-title">Scientific presentations</h2></div>
+<div class="presentations-scroll" role="region" aria-label="Scientific presentations table; scroll horizontally on smaller screens" tabindex="0"><table class="presentations-table"><thead><tr><th scope="col">Date</th><th scope="col">Location</th><th scope="col">Presentation</th><th scope="col">Meeting title</th><th scope="col">Organiser</th><th scope="col">Link</th></tr></thead><tbody>
+<tr><td>2026-10</td><td>Maastricht, Netherlands</td><td>Talk</td><td>28th Congress · Sleep Europe 2026 — Master class</td><td>European Sleep Research Society</td><td>—</td></tr>
+<tr><td>2026-09</td><td>Milan, Italy</td><td>Poster &amp; talk</td><td>37th Annual Meeting</td><td>Society for Light, Rhythms, and Circadian Health</td><td>—</td></tr>
+<tr><td>2026-04</td><td>Barcelona, Spain</td><td>Poster<sup>*</sup></td><td>Global Exposome Summit 2026</td><td>The International Human Exposome Network (IHEN) and the Global Exposome Forum (GEF), in collaboration with ISGlobal</td><td>—</td></tr>
+<tr><td>2025-09</td><td>Budapest, Hungary</td><td>Poster<sup>*</sup></td><td>6th Central European Symposium on Building Physics (CESBP 2025)</td><td>International Association of Building Physics</td><td><a href="https://doi.org/10.1007/978-3-032-14019-7_79">Meeting report <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td>2025-08</td><td>Lübeck, Germany</td><td>Poster<sup>*</sup></td><td>Annual Meeting</td><td>European Biological Rhythms Society</td><td>—</td></tr>
+<tr><td>2025-06</td><td>Boston, USA</td><td>Poster<sup>*</sup></td><td>36th Annual Meeting</td><td>Society for Light, Rhythms, and Circadian Health</td><td><a href="https://www.mdpi.com/2624-5175/8/1/2">Meeting report <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td>2025-04</td><td>Liverpool, UK</td><td>Poster<sup>*</sup></td><td>Festival of Neuroscience 2025</td><td>British Neuroscience Association</td><td>—</td></tr>
+<tr><td>2024-11</td><td>Istanbul, Türkiye</td><td>Poster</td><td>BALKANLIGHT 2024 · Future of Lighting: Efficient and Intelligent</td><td>Turkish National Committee on Illumination (ATMK)</td><td><a href="http://hdl.handle.net/11527/25749">Meeting report <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td>2024-09</td><td>Manchester, UK</td><td>Poster<sup>*</sup></td><td>Breakthroughs in Understanding Natural Behaviour and its Neural Underpinnings</td><td>Physiological Society</td><td>—</td></tr>
+<tr><td>2024-07</td><td>Çanakkale, Türkiye</td><td>Talk</td><td>10th Ecology and Evolutionary Biology Symposium</td><td>Ekoloji ve Evrimsel Biyoloji Derneği</td><td>—</td></tr>
+<tr><td>2024-07</td><td>Chicago, USA</td><td>Poster<sup>*</sup></td><td>NUTRITION 2024</td><td>American Society for Nutrition</td><td><a href="https://doi.org/10.1016/j.cdnut.2024.102783">Meeting report <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td>2024-06</td><td>Prague, Czechia</td><td>Poster<sup>*</sup></td><td>35th Annual Meeting</td><td>Society for Light Treatment and Biological Rhythms</td><td><a href="https://www.mdpi.com/2624-5175/6/4/47">Meeting report <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td>2024-05</td><td>Izmir, Türkiye</td><td>Talk</td><td>9th International Bioengineering Student Congress</td><td>Ege University</td><td>—</td></tr>
+<tr><td>2023-05</td><td>Maine, USA</td><td>Poster</td><td>Chronobiology · Clocks Across the Phylogenetic Tree, from Single Cell to Humans</td><td>Gordon Research Conferences</td><td>—</td></tr>
+<tr><td>2023-05</td><td>Lausanne, Switzerland</td><td>Poster<sup>*</sup></td><td>34th Annual Meeting</td><td>Society for Light Treatment and Biological Rhythms</td><td><a href="https://www.mdpi.com/2624-5175/5/3/31">Meeting report <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td>2023-04</td><td>Brighton, UK</td><td>Poster</td><td>Festival of Neuroscience 2023</td><td>British Neuroscience Association</td><td>—</td></tr>
+<tr><td>2023-02</td><td>Florida, USA</td><td>Poster</td><td>Advances in Sleep &amp; Circadian Science</td><td>Sleep Research Society</td><td>—</td></tr>
+<tr><td>2022-11</td><td>Online</td><td>Talk</td><td>Human Physiological Responses to Light · Discussion meeting</td><td>US National Institutes of Health (NIH) &amp; Department of Energy (DOE)</td><td><a href="https://www.energy.gov/sites/default/files/2024-08/ssl-physiology_2022rdmtg-080724.pdf">Meeting report <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td>2022-07</td><td>Manchester, UK</td><td>Poster</td><td>33rd Annual Meeting</td><td>Society for Light Treatment and Biological Rhythms</td><td>—</td></tr>
+<tr><td>2022-05</td><td>Florida, USA</td><td>Poster</td><td>Annual Meeting</td><td>Society for Research on Biological Rhythms</td><td>—</td></tr>
+<tr><td>2021-06</td><td>Online</td><td>Poster</td><td>SLEEP 2021</td><td>Sleep Research Society</td><td>—</td></tr>
+<tr><td>2021-04</td><td>Online</td><td>Poster</td><td>Festival of Neuroscience</td><td>British Neuroscience Association</td><td>—</td></tr>
+<tr><td>2020-11</td><td>Online</td><td>Poster</td><td>Autumn Meeting</td><td>British Geriatrics Society</td><td><a href="https://doi.org/10.1093/ageing/afab030.10">Meeting report <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td>2020-05</td><td>Online</td><td>Poster</td><td>Annual Meeting</td><td>Society for Research on Biological Rhythms</td><td>—</td></tr>
+<tr><td>2020-03</td><td>Bahamas</td><td>Poster</td><td>2nd Neuroepigenetics &amp; Neuroepitranscriptomics Conference</td><td>Fusion Conferences</td><td>—</td></tr>
+<tr><td>2019-06</td><td>Manchester, UK</td><td>Talk</td><td>Ageing and Older Age Conference · Interdisciplinary thinking</td><td>Manchester Institute for Collaborative Research on Ageing (MICRA)</td><td><a href="https://www.manchester.ac.uk/discover/news/interdisciplinary-thinking-at-the-micra-ageing-and-older-age-conference/">Meeting report <span aria-hidden="true">↗</span></a></td></tr>
+<tr><td>2018-03</td><td>Manchester, UK</td><td>Poster</td><td>Dynamic Cell III</td><td>British Society of Cell Biology</td><td>—</td></tr>
+</tbody></table></div><p class="presentation-note" id="poster-note">* Poster presented by a co-author.</p></section>
+<section id="media" class="resource-section" aria-labelledby="media-title"><div class="resource-heading"><h2 id="media-title">In the media</h2><span>Selected coverage</span></div>
+<div class="press-grid">
+<article class="press-card"><a href="https://www.foxnews.com/food-drink/breakfast-timing-may-hold-key-living-longer-new-research-reveals"><img src="https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/09/1862/1046/senior-couple-eating-health-breakfast-longevity.jpg?ve=1&amp;tl=1" alt="" loading="lazy" decoding="async"><div class="press-copy"><p class="resource-label">Fox News, 2025</p><h3>Breakfast timing may hold the key to living longer, new research reveals</h3><span class="press-action">Read story <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="press-card"><a href="https://people.com/eating-breakfast-later-could-be-an-early-warning-sign-11804603"><img src="https://people.com/thmb/_PrSCQQHh6x_UIjuoKlazHoCa7c=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(826x278:828x280):format(webp)/breakfast-plate-090525-b7184777ae594e30add800322e83cb46.jpg" alt="" loading="lazy" decoding="async"><div class="press-copy"><p class="resource-label">People, 2025</p><h3>Eating Breakfast Later and Later? That Could Be an &#x27;Early Warning Sign&#x27; That Something&#x27;s Wrong</h3><span class="press-action">Read story <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="press-card"><a href="https://www.eurekalert.org/news-releases/1096755"><div class="press-placeholder" aria-hidden="true">Research in the news</div><div class="press-copy"><p class="resource-label">Eurekalert, 2025</p><h3>Meal timing in later life may matter for health and longevity</h3><span class="press-action">Read story <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="press-card"><a href="https://www.nationalgeographic.com.es/ciencia/buenas-noticias-para-quienes-madrugan-desayuno-temprano-disminuye-mortalidad-adultos-mayores-segun-estudio-durante-30-anos_26191"><img src="https://content.nationalgeographic.com.es/medio/2025/09/16/desayuno_f5b50414_250916171614_1280x854.webp" alt="" loading="lazy" decoding="async"><div class="press-copy"><p class="resource-label">National Geographic España, 2025 · Spanish</p><h3>Eating breakfast early reduces mortality in older adults, according to a 30-year study</h3><span class="press-action">Read story <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="press-card"><a href="https://www.womenshealthmag.com/health/a66122655/breakfast-time-mortality-risk/"><img src="https://hips.hearstapps.com/hmg-prod/images/red-toaster-toasting-two-bread-slices-on-yellow-royalty-free-image-1758558015.pjpeg?resize=1400:*" alt="" loading="lazy" decoding="async"><div class="press-copy"><p class="resource-label">Women&#x27;s Health, 2025</p><h3>This Is The Best Time Of Day To Eat Breakfast, According To New Research</h3><span class="press-action">Read story <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="press-card"><a href="https://www.har.mrc.ac.uk/news/shining-a-light-on-an-overlooked-animal-welfare-issue/"><img src="https://www.har.mrc.ac.uk/wp-content/uploads/MRC-Harwell-011-1536x1024.jpg" alt="" loading="lazy" decoding="async"><div class="press-copy"><p class="resource-label">UKRI Mary Lyon Centre, 2024</p><h3>Shining a light on an overlooked animal welfare issue</h3><span class="press-action">Read story <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="press-card"><a href="https://www.psychologytoday.com/us/blog/fulfillment-any-age/201908/the-health-news-is-good-if-you-re-morning-person"><img src="https://cdn.psychologytoday.com/sites/default/files/styles/article-inline-half-caption/public/field_blog_entry_images/2019-09/shutterstock_555427024.jpg?itok=S5qIaVR8" alt="" loading="lazy" decoding="async"><div class="press-copy"><p class="resource-label">Psychology Today, 2019</p><h3>The Health News Is Good if You’re a Morning Person</h3><span class="press-action">Read story <span aria-hidden="true">↗</span></span></div></a></article>
+<article class="press-card"><a href="https://research-hive.com/2019/08/20/the-enduring-impact-of-sleep-for-healthy-ageing/"><img src="https://research-hive.com/wp-content/uploads/2019/08/9458285375_643968d1f9_z.jpg" alt="" loading="lazy" decoding="async"><div class="press-copy"><p class="resource-label">Research Hive, 2019</p><h3>Why a good night’s sleep is important no matter our age</h3><span class="press-action">Read story <span aria-hidden="true">↗</span></span></div></a></article>
+</div></section>
 
-# Presentations
-
-<hr>
-
-### 2025 October - Current Topics in Sleep & Circadian Health
-
-**Monitoring real-world light exposure and its impact on sleep health**
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZO7NTiKYJcA" frameborder="0" allowfullscreen>
-
-</iframe>
-
-<hr>
-
-### 2025 September - Research Roundtable & Symposium: Diversity in the circadian, neuroendocrine and neurobehavioral effects of light in humans
-
-**Considering socioeconomics, language, & social norms in real-world
-light exposure**
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3INjZD2Fz_Q" frameborder="0" allowfullscreen>
-
-</iframe>
-
-<hr>
-
-<br><br><br>
-
-<hr>
-
-## Talks
-
-<hr>
-
--   10^th^ Ecology and Evolutionary Biology Symposium (July 2024,
-    Canakkale TÜRKİYE)
-
--   9^th^ International Bioengineering Student Congress, Ege University
-    (May 2024, Izmir TÜRKİYE)
-
--   US National Institutes of Health (NIH) and Department of Energy
-    (DOE) discussion meeting - Human Physiological Responses to Light
-    (November 2022)
-    <https://www.energy.gov/sites/default/files/2024-08/ssl-physiology_2022rdmtg-080724.pdf>
-
--   Interdisciplinary thinking at the MICRA ‘Ageing and Older Age
-    Conference’
-    <https://www.manchester.ac.uk/discover/news/interdisciplinary-thinking-at-the-micra-ageing-and-older-age-conference/>
-
-<hr>
-
-<br><br><br>
-
-<hr>
-
-## Scientific conferences
-
-<hr>
-
--   Society for Light, Rhythms, and Circadian Health, 36^th^ Annual
-    Meeting (June 2025, Boston USA) <https://www.mdpi.com/2624-5175/8/1/2>
-
--   European Biological Rhythms Society (EBRS), Annual Meeting (August 2025, Lubeck GERMANY)
-
--   Physiological Society, Breakthroughs in Understanding Natural Behaviour and its Neural Underpinnings (September 2024, Manchester UK)
-
--   Society for Light Treatment and Biological Rhythms, 35^th^ Annual
-    Meeting (June 2024, Prague CZECHIA) <https://www.mdpi.com/2624-5175/6/4/47>
-    
--   British Neuroscience Association, Festival of Neuroscience 2023
-    (April 2025, Liverpool UK)
-    
--   NUTRITION 2024, American Society for Nutrition (July 2024, Chicago
-    USA) <https://doi.org/10.1016/j.cdnut.2024.102783>
-
--   GRC Chronobiology, Clocks Across the Phylogenetic Tree, from Single
-    Cell to Humans (May 2023, Maine USA)
-
--   Society for Light Treatment and Biological Rhythms, 34^th^ Annual
-    Meeting (May 2023, Lausanne SWITZERLAND) <https://www.mdpi.com/2624-5175/5/3/31>
-
--   British Neuroscience Association, Festival of Neuroscience 2023
-    (April 2023, Brighton UK)
-
--   Sleep Research Society, Advances in Sleep & Circadian Science (Feb
-    2023, Florida USA)
-
--   Society for Light Treatment and Biological Rhythms, 33^rd^ Annual
-    Meeting (July 2022, Manchester UK)
-
--   Society for Research on Biological Rhythms, Annual Meeting (May
-    2022, Florida USA)
-
--   Sleep Research Society, SLEEP 2021 (June 2021)
-
--   British Neuroscience Association, Festival of Neuroscience (April 2021) 
-
--   British Geriatrics Society, Autumn Meeting (November 2020,
-    Manchester UK) <https://doi.org/10.1093/ageing/afab030.10>
-
--   Society for Research on Biological Rhythms Meeting (May 2020)
-
--   2^nd^ Neuroepigenetics & Neuroepitranscriptomics Conference, (March
-    2020, BAHAMAS)
-
--   British Society of Cell Biology, Dynamic Cell III (March 2018,
-    Manchester UK)
-
-<hr>
-
-<br><br><br>
-
-<hr>
-
-# In the media
-
-<hr>
-
-```{asis}
-<style>
-.media-card {
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  padding: 1rem;
-  background: #fafafa;
-  box-shadow: 2px 2px 5px rgba(0,0,0,0.08);
-  transition: 0.2s;
-  display: flex; 
-  align-items: center;
-  width: 100%; 
-  max-width: none; 
-}
-.media-card:hover {
-  box-shadow: 4px 4px 10px rgba(0,0,0,0.15);
-  transform: translateY(-3px);
-}
-.media-card a {
-  text-decoration: none;
-  color: #333;
-  display: flex;
-  width: 100%;
-}
-.media-card img {
-  width: 100px; 
-  height: 100px; 
-  object-fit: cover; 
-  border-radius: 4px;
-  margin-right: 1rem; 
-  flex-shrink: 0;
-}
-.media-card .text-content {
-  display: flex;
-  flex-direction: column;
-}
-.media-card .text-content .title {
-  font-weight: bold;
-  margin-bottom: 0.2rem;
-  font-size: 1.7rem;
-}
-.media-card .text-content .source {
-  color: #666;
-  font-size: 1.5rem;
-}
-</style>
+</div>
 ```
-
-::: media-card
-<a href="https://www.foxnews.com/food-drink/breakfast-timing-may-hold-key-living-longer-new-research-reveals" target="_blank">
-<img src="https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/09/1862/1046/senior-couple-eating-health-breakfast-longevity.jpg?ve=1&tl=1" alt="Thumbnail"/>
-<div class="text-content">
-<div class="title">Breakfast timing may hold the key to living longer, new research reveals</div>
-<div class="source">Fox News, 2025</div>
-</div>
-</a>
-:::
-
-::: media-card
-<a href="https://people.com/eating-breakfast-later-could-be-an-early-warning-sign-11804603" target="_blank">
-<img src="https://people.com/thmb/_PrSCQQHh6x_UIjuoKlazHoCa7c=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(826x278:828x280):format(webp)/breakfast-plate-090525-b7184777ae594e30add800322e83cb46.jpg" alt="Thumbnail"/>
-<div class="text-content">
-<div class="title">Eating Breakfast Later and Later? That Could Be an 'Early Warning Sign' That Something's Wrong</div>
-<div class="source">People, 2025</div>
-</div>
-</a>
-:::
-
-::: media-card
-<a href="https://www.eurekalert.org/news-releases/1096755" target="_blank">
-<img src="https://people.com/thmb/_PrSCQQHh6x_UIjuoKlazHoCa7c=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(826x278:828x280):format(webp)/breakfast-plate-090525-b7184777ae594e30add800322e83cb46.jpg" alt="Thumbnail"/>
-<div class="text-content">
-<div class="title">Meal timing in later life may matter for health and longevity</div>
-<div class="source">Eurekalert, 2025</div>
-</div>
-</a>
-:::
-
-::: media-card
-<a href="https://www.nationalgeographic.com.es/ciencia/buenas-noticias-para-quienes-madrugan-desayuno-temprano-disminuye-mortalidad-adultos-mayores-segun-estudio-durante-30-anos_26191" target="_blank">
-<img src="https://content.nationalgeographic.com.es/medio/2025/09/16/desayuno_f5b50414_250916171614_1280x854.webp" alt="Thumbnail"/>
-<div class="text-content">
-<div class="title">Eating breakfast early reduces mortality in older adults, according to a 30-year study</div>
-<div class="source">National Geographic, 2025</div>
-</div>
-</a>
-:::
-
-::: media-card
-<a href="https://www.womenshealthmag.com/health/a66122655/breakfast-time-mortality-risk/" target="_blank">
-<img src="https://hips.hearstapps.com/hmg-prod/images/red-toaster-toasting-two-bread-slices-on-yellow-royalty-free-image-1758558015.pjpeg?resize=1400:*" alt="Thumbnail"/>
-<div class="text-content">
-<div class="title">This Is The Best Time Of Day To Eat Breakfast, According To New Research</div>
-<div class="source">Women's Health, 2025</div>
-</div>
-</a>
-:::
-
-::: media-card
-<a href="https://www.har.mrc.ac.uk/news/shining-a-light-on-an-overlooked-animal-welfare-issue/" target="_blank">
-<img src="https://www.har.mrc.ac.uk/wp-content/uploads/MRC-Harwell-011-1536x1024.jpg" alt="Thumbnail"/>
-<div class="text-content">
-<div class="title">Shining a light on an overlooked animal welfare issue</div>
-<div class="source">UKRI Mary Lyon Centre, 2024</div>
-</div>
-</a>
-:::
-
-::: media-card
-<a href="https://www.psychologytoday.com/us/blog/fulfillment-any-age/201908/the-health-news-is-good-if-you-re-morning-person" target="_blank">
-<img src="https://cdn.psychologytoday.com/sites/default/files/styles/article-inline-half-caption/public/field_blog_entry_images/2019-09/shutterstock_555427024.jpg?itok=S5qIaVR8" alt="Thumbnail"/>
-<div class="text-content">
-<div class="title">The Health News Is Good if You’re a Morning Person</div>
-<div class="source">Psychology Today, 2019</div>
-</div>
-</a>
-:::
-
-::: media-card
-<a href="https://research-hive.com/2019/08/20/the-enduring-impact-of-sleep-for-healthy-ageing/" target="_blank">
-<img src="https://research-hive.com/wp-content/uploads/2019/08/9458285375_643968d1f9_z.jpg" alt="Thumbnail"/>
-<div class="text-content">
-<div class="title">Why a good night’s sleep is important no matter our age</div>
-<div class="source">Research Hive, 2019</div>
-</div>
-</a>
-:::
-
-<hr>
-
-<br><br><br>
-
-<hr>
-
-# Recent activities
-
-<hr>
-
--   Division reporter (2025-2026), CIE - International Commission on
-    Illumination, Division Reporter DR6-50 ‘Optimal Spectral Weighting
-    Functions for Biological and Ecological Effects of Environmental
-    Light Pollution’ <https://www.cie.co.at/reporter/dr-6-50>
-
--   ERASMUS+ programme researcher visit grant (2025 May), 1 week visit
-    to the Translational Sensory & Circadian Neuroscience Unit led by
-    Prof. Manuel Spitschan at the Max Plack Institute for Biological
-    Cybernetics in Tübingen and Technical University of Munich (TUM)
-    <https://www.tscnlab.org/news/didikoglu-visit>
-
--   Technical committee membership (2023-2026), CIE - International
-    Commission on Illumination, Technical Committee JTC20 ‘Wearable
-    alpha-opic dosimetry and light logging methods, limitations, device
-    calibration and data schemes’
-    <https://cie.co.at/technicalcommittees/wearable-alpha-opic-dosimetry-and-light-loggingmethods-limitations-device>
-
--   International workshop on Light Metrics for Biology: Light Pollution
-    (March 2025), Manchester, UK
-    <https://cie.co.at/news/4th-manchester-workshop-light-metrics-biology-light-pollution>
-
--   International workshop on Measurement and Standardisation of
-    Lighting for Laboratory Mammals (February 2023), Manchester, UK
-
--   Thomas Ashton Institute for Risk and Regulatory Research workshop, a
-    discussion meeting with sector leaders about light and circadian
-    rhythm; exploring opportunities for interventions to improve health,
-    wellbeing and productivity in occupational setting (March 2023),
-    Manchester, UK
-
--   Closing the Sleep Gap in Mental Health, a one-day event for
-    clinicians to improve knowledge of treating sleep problems in people
-    with mental health difficulties (January 2023), Manchester, UK
-    <https://www.gmmh.nhs.uk/news/closing-the-sleep-gap-in-mental-health-a-oneday-event-for-clinicians-to-improve-knowledge-of-treating-sleep-problems-in-people-with-mental-health-difficulties-5955/>
-
-<hr>
