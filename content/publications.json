@@ -11,9 +11,21 @@
     "Early life programming",
     "Light & cognition",
     "Sleep & ageing",
-    "Bioimaging"
+    "Bioimaging",
+    "Environmental health"
   ],
   "publications": [
+    {
+      "title": "Distinguishing climate anxiety from general psychological distress in the prediction of pro-environmental behaviour",
+      "authors": "Kaptan S.K., **Didikoglu A.**",
+      "journal": "BJPsych Open",
+      "doi": "10.1192/bjo.2026.12175",
+      "tags": ["Environmental health"],
+      "source": "https://www.cambridge.org/core/journals/bjpsych-open/article/distinguishing-climate-anxiety-from-general-psychological-distress-in-the-prediction-of-proenvironmental-behaviour/297CF9149D71FDACBB87BCF8D15A894E",
+      "year": 2027,
+      "kind": "article",
+      "url": "https://doi.org/10.1192/bjo.2026.12175"
+    },
     {
       "title": "Recommended biological spectral sensitivity functions for measuring and managing light at night",
       "authors": "Lucas R.J., Brown T.M., Brainard G., **Didikoglu A.**, et al.",
